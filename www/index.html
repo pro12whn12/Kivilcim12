@@ -1,0 +1,11 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#05060f"><title>Kıvılcım</title><link rel="stylesheet" href="style.css"></head><body>
+<div id="app"><main>
+<section id="v-chat" class="v on"><div id="orb"><i class="r1"></i><i class="r2"></i><i class="r3"></i><i class="core"></i></div><div id="msgs"></div>
+<div id="bar"><input id="in" placeholder="Bir şey yaz veya konuş…" autocomplete="off"><button id="mic" aria-label="Konuş">Konuş</button><button id="snd">Gönder</button></div></section>
+<section id="v-rut" class="v"></section><section id="v-tools" class="v"></section><section id="v-set" class="v"></section></main>
+<nav id="tabs"><button data-t="chat" class="on">Sohbet</button><button data-t="rut">Rutin</button><button data-t="tools">Araçlar</button><button data-t="set">Ayarlar</button></nav></div>
+<div id="sub"><div id="subh"><button id="subx">Geri</button><b id="subt"></b></div><div id="subb"></div></div>
+<div id="lock"><h1 id="lh">Kıvılcım</h1><p>Kilitli</p><input id="lp" type="password" inputmode="numeric" placeholder="PIN" autocomplete="off"><button id="lg">Aç</button></div>
+<div id="onb"><div class="card"><h2>Hoş geldin</h2><p>Kıvılcım, kendi yapay zeka anahtarınla çalışan bir asistandır. Anahtarın ve verilerin yalnızca bu telefonda saklanır.</p><p class="small">Sohbet mesajların, seçtiğin yapay zeka sağlayıcısına (Gemini, OpenRouter, OpenAI, Groq veya Claude) gönderilir. Yapay zeka hata yapabilir; sağlık, hukuk ve para konularında uzmana danış.</p>
+<label>Sağlayıcı<select id="ob-p"></select></label><label>API anahtarı<input id="ob-k" type="password" placeholder="Anahtarı yapıştır" autocomplete="off"></label><p class="small" id="ob-l"></p><button id="ob-go">Başla</button></div></div>
+<div id="toast"></div><script src="core.js"></script><script src="app.js"></script></body></html>
