@@ -1,0 +1,16 @@
+{
+ "name": "kivilcim",
+ "version": "1.0.0",
+ "private": true,
+ "description": "Kıvılcım: kendi API anahtarınla çalışan Türkçe yapay zeka asistanı",
+ "scripts": { "test": "node test/core.test.js && node test/smoke.js" },
+ "dependencies": {
+  "@capacitor/android": "^6.1.2",
+  "@capacitor/core": "^6.1.2",
+  "@capacitor/local-notifications": "^6.1.0"
+ },
+ "devDependencies": {
+  "@capacitor/assets": "^3.0.5",
+  "@capacitor/cli": "^6.1.2"
+ }
+}
